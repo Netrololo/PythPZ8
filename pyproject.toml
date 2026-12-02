@@ -1,0 +1,22 @@
+[project]
+name = "fastapi-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Netrololo",email = "danilgusenkov2001@gmail.com"}
+]
+requires-python = ">=3.15"
+dependencies = [
+    "sqlalchemy (>=2.1.9,<3.0.0)",
+    "uvicorn (>=0.55.0,<0.56.0)",
+    "alembic (>=1.20.1,<2.0.0)",
+    "pydantic-settings (>=2.16.3,<3.0.0)",
+    "psycopg2 (>=2.9.13,<3.0.0)",
+    "asyncio (>=4.0.0,<5.0.0)",
+    "fastapi (>=0.165.0,<0.166.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
